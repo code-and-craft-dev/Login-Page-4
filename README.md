@@ -14,9 +14,5 @@ An editorial split-spread authentication portal inspired by private archival rea
 ## Versions Included
 
 - **`index.html`**: Full production-craft edition with password visibility toggle, custom hairline checkbox, post-interaction inline error messages, polite live-region announcements, and inline demo status notices.
-- **`minimal/index.html`**: Stripped-down edition (330 lines) retaining the editorial spread, calibrated palette, `Baskervville` + `Hanken Grotesk` typography, focus underline transitions, `inert` view switching, and responsive layout.
 
-## Design System Docs
 
-- `PRODUCT.md` — Product truth, scope, and constraints.
-- `MASTER.md` — Full primitive/semantic color ramps, WCAG contrast verification matrix, typography scale, and motion tokens.
